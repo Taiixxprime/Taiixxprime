@@ -6,9 +6,6 @@
  listening to...
  
 # 𝗛𝗘𝗟𝗟𝗢 !
-
-<img width="2048" height="1152" alt="rick prime and rick c-131 matching pfp-Photoroom-2048x1152" src="https://github.com/user-attachments/assets/4447ee86-0979-41ff-bd22-7a027618244a" />
-
 Welcome to my page! Feel free to check my strawpage if you want to, but other than that, here's a few things off my GitHub alone if you're too lazy to open the strawpage link.
 
 ---
@@ -45,8 +42,8 @@ Sometimes I am quite weird when I'm comfortable with you. Platonical flirting mi
 
 # 𝗔𝗚𝗔𝗜𝗡 𝗜𝗡 𝗛𝗨𝗚𝗘 𝗧𝗘𝗫𝗧,, 𝗗𝗡𝗜 𝗗𝗡𝗜 𝗗𝗡𝗜 𝗥𝗜𝗖𝗞𝗢𝗥𝗧𝗬 𝗣𝗟𝗘𝗔𝗦𝗘 !
 
-<img width="735" height="473" alt="prime rick art-Photoroom" src="https://github.com/user-attachments/assets/3eb01e77-8c77-4728-a8a8-38f53c763422" />
+
 
 ---
 
-# 𝗧𝗛𝗘 𝗘𝗡𝗗 𝗕𝗔𝗟𝗔𝗟𝗔𝗟𝗔.
+# 𝗧𝗛𝗘 𝗘𝗡𝗗! bye-bye
