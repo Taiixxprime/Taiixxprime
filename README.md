@@ -4,7 +4,9 @@
   </a>
 </p>
  listening to...
- 
+
+ <img width="736" height="1030" alt="rick prime (11)-Photoroom" src="https://github.com/user-attachments/assets/661d9623-b847-4abd-b341-33f4e114ac84" />
+
 # 𝗛𝗘𝗟𝗟𝗢 !
 Welcome to my page! Feel free to check my strawpage if you want to, but other than that, here's a few things off my GitHub alone if you're too lazy to open the strawpage link.
 
