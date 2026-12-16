@@ -11,7 +11,7 @@ Welcome to my page! Feel free to check my strawpage if you want to, but other th
 
 Friendly / respectful people! Shipping is okay with me, as long as it's not huge age gaps between fictional characters or OCs. Anything taboo / heavy topics, I would strongly like to avoid.
 
-Multi-fandoms are allowed to interact; I'm not strict about that! My main fandoms right now are Rick and Morty, Doctor Who, and Jujutsu Kaisen!
+Multi-fandoms are allowed to interact; I'm not strict about that! My main fandoms right now are Rick and Morty, Doctor Who, HANNIBAL[2015], and Jujutsu Kaisen!
 
 ## 𝗗𝗢 𝗡𝗢𝗧 𝗜𝗡𝗧𝗘𝗥𝗔𝗖𝗧 / 𝗜𝗡𝗧𝗘𝗥𝗔𝗖𝗧 𝗪𝗜𝗧𝗛 𝗖𝗔𝗨𝗧𝗜𝗢𝗡 !
 
@@ -21,6 +21,7 @@ People over the age of 18+, please IWC, as I am a minor and still might get unco
 
 I also want to interact with caution for "yumeshippers" as it is a new term for me and a lot of them haven't been too nice to me. If you're a good one, then feel free to interact!!
 
+i'm ok with people who have a fictionkin/fictional other to be my friend just iwc at first because just like yume's they're also a new term to me.
 ---
 
 *That should shortly be it mainly, but here's a few things about me!*
